@@ -3,10 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#08132A">
 <title>AI Project | Viri Reddy</title>
-<meta name="description" content="Purchase Order Bottleneck Analysis: using an AI assistant to find patient delays in messy data, told in SCQA.">
+<meta name="description" content="Purchase Order Bottleneck Analysis: using an AI assistant to find patient delays in messy data.">
 <meta property="og:title" content="AI Project | Viri Reddy">
-<meta property="og:description" content="Purchase Order Bottleneck Analysis: using an AI assistant to find patient delays in messy data, told in SCQA.">
+<meta property="og:description" content="Purchase Order Bottleneck Analysis: using an AI assistant to find patient delays in messy data.">
 <meta property="og:image" content="assets/img/linkedin-cover.png">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/gelasio-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -19,7 +20,7 @@
   <div class="wrap">
     <a class="brand" href="index.html">Viri Reddy<span>.</span></a>
     <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-    <nav class="nav" id="nav" aria-label="Main"><a href="index.html">Home</a><a href="resume.html">Resume</a><a href="projects.html">Projects</a><a href="ai-project.html" aria-current="page">AI Project</a><a href="stories.html">Stories</a><a href="writing.html">Writing</a><a href="swot.html">Self-SWOT</a><a href="brand.html">Brand</a><a href="contact.html">Contact</a></nav>
+    <nav class="nav" id="nav" aria-label="Main"><a href="index.html">Home</a><a href="resume.html">Resume</a><a href="projects.html">Projects</a><a href="ai-project.html" aria-current="page">AI Project</a><a href="story.html">Story</a><a href="outlook.html">Outlook</a><a href="swot.html">SWOT</a><a href="brand.html">Brand</a><a href="contact.html">Contact</a></nav>
   </div>
 </header>
 <main id="main">
@@ -29,20 +30,19 @@
 <p class="lead">How I used an AI assistant to find where gene therapy patients were getting held up, and then built a process so the data couldn’t stay messy.</p>
 </div></section>
 <section class="section" style="padding-top:0"><div class="wrap">
-  <div class="tags" style="margin-top:0"><span class="tag">Operations</span><span class="tag">Patient journey</span><span class="tag">Unstructured data</span><span class="tag">Process design</span><span class="tag">An AI assistant</span></div>
-  <p class="note" style="max-width:760px">Framework: SCQA (Situation, Complication, Question, Answer), with the answer led by its conclusion. Patient data, insurer and hospital names, and internal figures are kept off this site.</p>
+  <div class="tags" style="margin:0 0 44px"><span class="tag">Operations</span><span class="tag">Patient journey</span><span class="tag">Unstructured data</span><span class="tag">Process design</span><span class="tag">AI assistant</span></div>
 
-  <div class="scqa"><div class="letter">S</div><div class="narrow"><h4>Situation</h4>
-    <p>At Genetix Biotherapeutics in summer 2026, I worked with the head of patient journey on commercial strategy. Before a patient can receive gene therapy, there has to be a purchase order, and getting one is complicated because insurers and hospitals negotiate reimbursement. How long that takes varies by insurer, insurance type and hospital policy. With Genetix growing from treating about 210 patients a year to about 1,000 by 2030, every unexplained delay matters more.</p></div></div>
+  <div class="beat narrow"><h4>Situation</h4>
+    <p>At Genetix Biotherapeutics, a gene therapy company, I worked with the head of patient journey on commercial strategy. Before a patient can receive gene therapy, the hospital needs a purchase order, and getting one is complicated because insurers and hospitals negotiate who pays and how much. How long that takes varies by insurer, insurance type and hospital policy. With Genetix growing from treating about 210 patients a year to about 1,000 by 2030, every unexplained delay matters more.</p></div>
 
-  <div class="scqa"><div class="letter">C</div><div class="narrow"><h4>Complication</h4>
-    <p>She gave me tracking data from multiple insurers and an open-ended ask: find where patients get held up. The data wasn’t standardized. Fields differed by insurer, dates were missing, and the notes ran from two words to full paragraphs. My per-insurer charts showed timelines clearly, but they missed the hospital-side patterns buried in the free-text notes.</p></div></div>
+  <div class="beat narrow"><h4>Complication</h4>
+    <p>She gave me tracking data from multiple insurers and an open-ended ask: find where patients get held up. The data wasn’t standardized. Fields differed by insurer, dates were missing, and the notes ran from two words to full paragraphs. My per-insurer charts showed timelines clearly, but they missed the hospital-side patterns buried in the free-text notes.</p></div>
 
-  <div class="scqa"><div class="letter">Q</div><div class="narrow"><h4>Question</h4>
-    <p style="font-family:var(--serif);font-size:1.5rem;line-height:1.35">How do I find the real bottlenecks in messy, inconsistent data, and keep it from staying messy?</p></div></div>
+  <div class="beat narrow"><h4>Question</h4>
+    <p class="question">How do I find the real bottlenecks in messy, inconsistent data, and keep it from staying messy?</p></div>
 
-  <div class="scqa"><div class="letter">A</div><div><h4>Answer</h4>
-    <p class="narrow" style="font-size:1.15rem"><b>Use AI to read what my charts couldn’t, verify every pattern myself, then fix the tracking process at the source.</b></p>
+  <div class="beat"><h4>Answer</h4>
+    <p class="narrow" style="font-size:1.15rem;color:var(--white)"><b>Use AI to read what my charts couldn’t, verify every pattern myself, then fix the tracking process at the source.</b></p>
     <h3>What I asked AI to do, and why</h3>
     <p class="narrow">I asked an AI assistant to parse the unstructured notes and pull out the most common reasons for the longest delays, because reading hundreds of notes by hand wasn’t realistic. I refined my prompts over several rounds to get a clean, structured list. Then, since so many fields were blank, I had it help me think through how to standardize tracking.</p>
     <div class="split">
@@ -54,27 +54,26 @@
     <h3>How AI changed the solution</h3>
     <p class="narrow">It surfaced patterns my charts couldn’t, and it moved the project from analysis to a process fix. Without it, I would have delivered a set of charts. With it, I delivered a reason for the delays and a way to stop the data gaps behind them.</p>
     <h3>Result</h3>
-    <p class="narrow">A tracking template where conditional formatting locks the status cell until a date is entered, so no case moves forward without data. It rolled out near the end of my internship. The head of patient journey said it was the clearest picture she’d had of bottlenecks across all insurers.</p>
-  </div></div>
+    <p class="narrow" style="margin:0">A tracking template where conditional formatting locks the status cell until a date is entered, so no case moves forward without data. It rolled out near the end of my internship. The head of patient journey said it was the clearest picture she’d had of bottlenecks across all insurers.</p>
+  </div>
 </div></section>
 
-<section class="section section--white"><div class="wrap">
-  <div class="eyebrow">AI Task Canvas</div>
-  <h2>How I set up the work with AI</h2>
-  <p class="lead" style="margin-bottom:28px">The seven elements of my prompt, plus how I checked and used the result.</p>
-  <div class="table-wrap"><table class="canvas"><tr><th>Role / Persona</th><td>An operations analyst who knows healthcare reimbursement and reads case notes carefully, sorting them into consistent categories.</td></tr><tr><th>Task</th><td>Read the free-text notes on each case and pull out the most common reasons behind the longest purchase order delays, as a clean, structured list. In a second step, help me think through how to standardize the tracking fields.</td></tr><tr><th>Purpose</th><td>Find the bottlenecks my per-insurer charts couldn’t see, so the patient journey team knows where to step in, and keep the data from staying messy.</td></tr><tr><th>Audience</th><td>Me first, so I could verify the output, and then the head of patient journey, who needed one clear picture across all insurers.</td></tr><tr><th>Context</th><td>Tracking data from multiple insurers. Fields differ by insurer, dates are missing, and notes range from two words to full paragraphs. Timelines vary by insurer, insurance type and hospital policy.</td></tr><tr><th>Constraints</th><td>Use only what is in the notes and don’t invent reasons. Flag notes too vague to categorize. <span class="ph">[CONFIRM: how patient information was protected or de-identified before using the AI assistant]</span></td></tr><tr><th>Output</th><td>A structured list of delay reasons grouped by category, with how often each appears and example notes. Later, a proposed set of standard tracking fields.</td></tr><tr class="after"><th>How I verified the output<small>After the work</small></th><td>I checked the AI’s findings against the data before trusting any pattern, tracing its categories back to the original notes and the case timelines, and refined my prompts over several rounds until the list was clean and consistent.</td></tr><tr class="after"><th>Impact<small>After the work</small></th><td>Surfaced hospital-side bottlenecks hidden in free text, led to a tracking template that rolled out near the end of my internship, and gave the head of patient journey what she called the clearest picture she’d had of bottlenecks across all insurers.</td></tr><tr class="after"><th>What I’d do differently<small>After the work</small></th><td><span class="ph">[CONFIRM: Start the standardization conversation earlier, so the template had more time in use before my internship ended, and keep a log of each prompt version and what changed.]</span></td></tr></table></div>
+<section class="section section--alt"><div class="wrap">
+  <div class="eyebrow">Looking back</div>
+  <h2 style="margin-bottom:28px">Verification, impact and what I’d change</h2>
+  <div class="grid g3"><div class="card"><div class="icon-tile"><svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></div><h3>How I verified the output</h3><p class="muted">I traced every delay category the AI gave me back to the original notes and case timelines before trusting it, and refined my prompts over several rounds until the list was clean and consistent.</p></div><div class="card"><div class="icon-tile"><svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></div><h3>Impact</h3><p class="muted">It surfaced hospital-side bottlenecks hidden in free text and led to a tracking template that rolled out before I left. The head of patient journey called it the clearest picture she’d had across all insurers.</p></div><div class="card"><div class="icon-tile"><svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.4 1.1 2.2h5c0-.8.4-1.6 1.1-2.2A6 6 0 0 0 12 3Z"/></svg></div><h3>What I’d do differently</h3><p class="muted">Before jumping into the analysis, I’d first ask the AI to organize the data into a structure that makes sense and flag exactly what’s missing. Starting from that clean base would have taken less time.</p></div></div>
 </div></section>
 
 <section class="section"><div class="wrap">
   <div class="eyebrow">Final deliverable</div>
-  <h2>Tracking template mock-up</h2>
-  <p class="lead" style="margin-bottom:24px">An anonymized rebuild of the template with fictional data. The status cell stays locked until the date for that stage is entered, so no case can move forward without data.</p>
+  <h2>Tracking template</h2>
+  <p class="lead" style="margin-bottom:24px">The status cell stays locked until the date for that stage is entered, so no case can move forward without data.</p>
   <div class="table-wrap"><table class="mock">
     <tr><th>Case ID</th><th>Insurer</th><th>Insurance type</th><th>Hospital</th><th>PO request sent</th><th>Insurer response</th><th>PO received</th><th>Status</th><th>Days open</th></tr>
-    <tr><td>PO-0101</td><td>Insurer A</td><td>Commercial</td><td>Hospital 1</td><td>02/03</td><td>02/10</td><td>02/24</td><td><span class="pill ok">PO received</span></td><td>21</td></tr><tr><td>PO-0102</td><td>Insurer B</td><td>Medicaid</td><td>Hospital 2</td><td>02/05</td><td>02/19</td><td><span class="empty">—</span></td><td><span class="pill wait">Awaiting PO</span></td><td>33</td></tr><tr><td>PO-0103</td><td>Insurer C</td><td>Commercial</td><td>Hospital 1</td><td>02/11</td><td><span class="empty">—</span></td><td><span class="empty">—</span></td><td><span class="pill go">Request sent</span></td><td>27</td></tr><tr><td>PO-0104</td><td>Insurer A</td><td>Medicare</td><td>Hospital 3</td><td><span class="empty">—</span></td><td><span class="empty">—</span></td><td><span class="empty">—</span></td><td class="locked"><span class="locked"><svg class="ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg> Enter date first</span></td><td>—</td></tr>
+    <tr><td>PO-0101</td><td>Insurer A</td><td>Commercial</td><td>Hospital 1</td><td>02/03</td><td>02/10</td><td>02/24</td><td><span class="pill ok">PO received</span></td><td>21</td></tr><tr><td>PO-0102</td><td>Insurer B</td><td>Medicaid</td><td>Hospital 2</td><td>02/05</td><td>02/19</td><td><span class="empty">—</span></td><td><span class="pill wait">Awaiting PO</span></td><td>33</td></tr><tr><td>PO-0103</td><td>Insurer C</td><td>Commercial</td><td>Hospital 1</td><td>02/11</td><td><span class="empty">—</span></td><td><span class="empty">—</span></td><td><span class="pill go">Request sent</span></td><td>27</td></tr><tr><td>PO-0104</td><td>Insurer A</td><td>Medicare</td><td>Hospital 3</td><td><span class="empty">—</span></td><td><span class="empty">—</span></td><td><span class="empty">—</span></td><td class="locked"><span><svg class="ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg> Enter date first</span></td><td>—</td></tr>
   </table></div>
-  <p class="muted small" style="margin-top:14px"><svg class="ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg> Row PO-0104 shows the lock: with no request date, the status cell is greyed out and won’t accept an entry. All cases, insurers, hospitals and dates are fictional.</p>
-  <div class="btns" style="margin-top:20px"><a class="btn btn-primary" href="assets/files/PO-Tracking-Template-Mockup.xlsx" download><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M4 20h16"/></svg> Download the mock-up (Excel)</a></div>
+  <p class="muted small" style="margin-top:14px">Mock-up.</p>
+  <div class="btns" style="margin-top:12px"><a class="btn btn-primary" href="assets/files/PO-Tracking-Template-Mockup.xlsx" download><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M4 20h16"/></svg> Download the mock-up (Excel)</a></div>
 </div></section>
 </main>
 <footer class="site-footer">
@@ -87,7 +86,7 @@
       <a href="mailto:viri.reddy@wustl.edu"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg> viri.reddy@wustl.edu</a>
       <a href="https://www.linkedin.com/in/viri-reddy" target="_blank" rel="noopener"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1 1"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1-1"/></svg> linkedin.com/in/viri-reddy</a>
     </div>
-    <div class="copy">© 2026 Viri Reddy · Collaborative · Innovative · Ambitious</div>
+    <div class="copy">© 2026 Viri Reddy</div>
   </div>
 </footer>
 <script>
